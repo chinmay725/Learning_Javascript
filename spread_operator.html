@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!-- <script>
+        function sumRest(name,course,...args){   //rest operator while declaring function
+            document.write(`Hello my name is ${name} my course name is ${course} `);
+
+            let sum = 0;
+            for(let i in args){
+                sum+=args[i];
+            }
+
+            document.write(sum + "<br>");
+
+        }
+
+        var arr = [20,30,40];
+        sumRest("Chinmay",...arr);  //spread while function call
+    </script> -->
+
+    <!-- <script>
+        var arr1 = [10,20,30,40];
+        console.log(arr1);  //10,20,30,40
+        console.log(...arr1);  //10 20 30 40
+        console.log([arr1]);  //10,20,30,40
+
+    </script> -->
+
+
+
+    <!-- <script>
+        var arr1 = [10,20,30];
+        var arr2 = [40,50,60,70];
+
+        // var arr3 = arr1.concat(arr2);
+        // var arr3 = arr1.concat(...arr1,...arr2);
+
+            var arr3 = [5,...arr1,...arr2,75];
+
+        console.log(arr3);
+    </script> -->
+
+
+    <script>
+        var obj1 = {
+            name:"Chinmay",
+            education: " B-tech",
+        }
+
+        var obj2 = {
+            age : 23,
+            phone: 9921404212
+        }
+
+        var obj3 = {...obj1,...obj2};
+
+        console.log(obj3);
+        document.write(obj3);
+
+        document.write(JSON.stringify(obj3));
+
+        document.write(`<pre>${JSON.stringify(obj3,null,4)}</pre>`);
+        //JSON.stringify(value,replacer,space)
+
+        document.write(`<pre>${JSON.stringify(obj3,["name", "age"],8)}</pre>`);
+    </script>
+
+</body>
+</html>

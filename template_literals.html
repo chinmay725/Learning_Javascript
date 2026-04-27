@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- <script>
+            var name = "Chinamy";
+            var address = "Pune";
+
+
+            //Old Way
+            document.write("Hello my name is " + name + " My address is " + address + " Welcome to 2026");
+
+
+            //using template Literals - ES6 Feature
+
+            let all = `<br> Hello my name is ${name} , my address is ${address} , Welcome to 2026`;
+            console.log(all);
+
+            let all2 = ` Hello my name is ${name} , my address is ${address} , Welcome to 2026`
+            console.log(all2);
+
+    </script> -->
+
+
+
+    <script>
+
+        let fname = "Anand Sir";
+        let lname = "Gaju";
+
+        //Function Defination
+        function fullName(fname, lname) {
+            return `${fname} ${lname}`;
+        }
+
+        //Function call inside template literal
+        let fulllName = `Hello my full name is ${fullName(fname,lname)}`;
+
+
+        //Print with Hello msg
+        document.write(fullName);
+
+        //print Full Name
+        document.write(fullName(fname, lname));
+
+    </script>
+</body>
+
+</html>

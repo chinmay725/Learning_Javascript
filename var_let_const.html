@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+        // Var Example
+
+        var fname = "Chinmay";   //Global Scope
+        var fname = "Anand Sir";   //RedeClar allow
+        fname = "Gajanan";   //Re-Assign Allow
+
+        console.log(fname);
+        document.write(fname);
+
+
+
+        //Let Example
+
+        let lname = "Chinmay";
+        // let lname = "Deshmukh"  //ReDeclar not allow
+        lname = "Deshmukh";  //Reassign allowed
+        document.write(lname);
+
+
+
+        //Const Example
+
+        const cname = "TCS";
+        // const cname = "Cognizant";  //Redeclar not allowed
+        cname = "FCT";  //Reassign not allowed
+        console.log(cname);
+
+
+
+        //Scope Example
+
+        if(10==10){   //True
+            var y = "Hello";
+            let x = "How Are You";
+            const z = "I am Fine";
+                console.log(x);   //Block Scope or Function Scope
+
+        }
+        console.log(z);  //Global
+
+    </script>
+</body>
+
+</html>
